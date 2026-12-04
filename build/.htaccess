@@ -22,6 +22,11 @@ AddCharset UTF-8 .html .css .js .txt .xml .svg .json
 # ------------------------------------------------------------
 ErrorDocument 404 /404.html
 
+# README é só para o GitHub: no servidor, responde 404
+<IfModule mod_alias.c>
+  RedirectMatch 404 (?i)^/README\.md$
+</IfModule>
+
 # ------------------------------------------------------------
 # Tipos de arquivo
 # ------------------------------------------------------------
