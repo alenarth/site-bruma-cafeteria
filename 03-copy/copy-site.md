@@ -198,4 +198,4 @@ As fornadas e os lotes de torra semanal têm disponibilidade diária, então val
 * **Horário resumido:** Ter–Sex: 08h às 19h | Sáb–Dom: 08h30 às 18h | Seg: Fechado
 * **Links legais:** Política de Privacidade · Gerenciar cookies
 * **Texto legal:** © 2026 Bruma Cafeteria. Todos os direitos reservados.
-* **Crédito:** Desenvolvido por OFS Digital
+* **Crédito:** Desenvolvido por OFSTA Digital
