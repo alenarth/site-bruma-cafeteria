@@ -115,45 +115,340 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,[
 </style>
 <link rel="stylesheet" href="/assets/css/style.css">
 
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "CafeOrCoffeeShop",
-  "@id": "https://brumacafeteria.com.br/#negocio",
-  "name": "Bruma Cafeteria",
-  "slogan": "O tempo certo de cada grão.",
-  "description": "Cafeteria de cafés especiais, torrefação artesanal e padaria de fermentação natural",
-  "url": "https://brumacafeteria.com.br/",
-  "logo": "https://brumacafeteria.com.br/assets/img/logo.png",
-  "image": "https://brumacafeteria.com.br/assets/img/og-image.jpg",
-  "telephone": "+55 41 3042-8810",
-  "taxID": "48.392.710/0001-54",
-  "priceRange": "R$ 12 a R$ 85",
-  "servesCuisine": ["Cafés especiais", "Padaria de fermentação natural"],
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Alameda Prudente de Moraes, 1142 - Batel",
-    "addressLocality": "Curitiba",
-    "addressRegion": "PR",
-    "postalCode": "80430-220",
-    "addressCountry": "BR"
-  },
-  "openingHoursSpecification": [
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"},
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:30", "closes": "18:00"}
-  ],
-  "areaServed": [
-    {"@type": "Place", "name": "Batel, Curitiba - PR"},
-    {"@type": "Place", "name": "Água Verde, Curitiba - PR"},
-    {"@type": "Place", "name": "Bigorrilho, Curitiba - PR"},
-    {"@type": "Place", "name": "Centro, Curitiba - PR"},
-    {"@type": "Place", "name": "Mercês, Curitiba - PR"}
-  ],
-  "hasMap": "https://g.page/bruma-cafeteria-curitiba",
-  "sameAs": [
-    "https://instagram.com/brumacafeteria",
-    "https://facebook.com/brumacafeteria",
-    "https://g.page/bruma-cafeteria-curitiba"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://brumacafeteria.com.br/#website",
+      "url": "https://brumacafeteria.com.br/",
+      "name": "Bruma Cafeteria",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://brumacafeteria.com.br/#negocio"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://brumacafeteria.com.br/#webpage",
+      "url": "https://brumacafeteria.com.br/",
+      "name": "Cafeteria de Cafés Especiais em Curitiba | Bruma Cafeteria",
+      "description": "Cafeteria de cafés especiais em Curitiba com torra própria toda terça, pães de fermentação natural e Wi-Fi para trabalhar no Batel. Peça pelo WhatsApp.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-12-04",
+      "isPartOf": {
+        "@id": "https://brumacafeteria.com.br/#website"
+      },
+      "about": {
+        "@id": "https://brumacafeteria.com.br/#negocio"
+      },
+      "breadcrumb": {
+        "@id": "https://brumacafeteria.com.br/#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "@id": "https://brumacafeteria.com.br/#imagem-principal",
+        "url": "https://brumacafeteria.com.br/assets/img/hero-1600.webp",
+        "contentUrl": "https://brumacafeteria.com.br/assets/img/hero-1600.webp",
+        "width": 1600,
+        "height": 1000,
+        "caption": "Xícara de cappuccino com latte art em forma de coração sobre balcão de madeira"
+      }
+    },
+    {
+      "@type": [
+        "CafeOrCoffeeShop",
+        "Bakery"
+      ],
+      "@id": "https://brumacafeteria.com.br/#negocio",
+      "name": "Bruma Cafeteria",
+      "description": "Cafeteria de cafés especiais, torrefação artesanal e padaria de fermentação natural no Batel, em Curitiba (PR).",
+      "slogan": "O tempo certo de cada grão.",
+      "url": "https://brumacafeteria.com.br/",
+      "telephone": "+55 41 3042-8810",
+      "taxID": "48.392.710/0001-54",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://brumacafeteria.com.br/#logo",
+        "url": "https://brumacafeteria.com.br/assets/img/logo.png",
+        "contentUrl": "https://brumacafeteria.com.br/assets/img/logo.png",
+        "width": 402,
+        "height": 512
+      },
+      "image": [
+        {
+          "@id": "https://brumacafeteria.com.br/#imagem-principal"
+        },
+        "https://brumacafeteria.com.br/assets/img/og-image.jpg",
+        "https://brumacafeteria.com.br/assets/img/sobre-900.webp",
+        "https://brumacafeteria.com.br/assets/img/servico-1-900.webp",
+        "https://brumacafeteria.com.br/assets/img/servico-2-900.webp",
+        "https://brumacafeteria.com.br/assets/img/servico-3-900.webp"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://brumacafeteria.com.br/#webpage"
+      },
+      "priceRange": "R$ 12 a R$ 85",
+      "currenciesAccepted": "BRL",
+      "servesCuisine": [
+        "Cafés especiais",
+        "Padaria de fermentação natural"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Alameda Prudente de Moraes, 1142 - Batel",
+        "addressLocality": "Curitiba",
+        "addressRegion": "PR",
+        "postalCode": "80430-220",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "@id": "https://brumacafeteria.com.br/#curitiba",
+          "name": "Curitiba",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Paraná"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Batel",
+          "containedInPlace": {
+            "@id": "https://brumacafeteria.com.br/#curitiba"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Água Verde",
+          "containedInPlace": {
+            "@id": "https://brumacafeteria.com.br/#curitiba"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Bigorrilho",
+          "containedInPlace": {
+            "@id": "https://brumacafeteria.com.br/#curitiba"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Centro",
+          "containedInPlace": {
+            "@id": "https://brumacafeteria.com.br/#curitiba"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Mercês",
+          "containedInPlace": {
+            "@id": "https://brumacafeteria.com.br/#curitiba"
+          }
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+55 41 99874-3210",
+        "url": "https://wa.me/5541998743210",
+        "availableLanguage": "Portuguese",
+        "areaServed": "BR"
+      },
+      "hasMap": "https://g.page/bruma-cafeteria-curitiba",
+      "sameAs": [
+        "https://instagram.com/brumacafeteria",
+        "https://facebook.com/brumacafeteria",
+        "https://g.page/bruma-cafeteria-curitiba"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:30",
+          "closes": "18:00"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "@id": "https://brumacafeteria.com.br/#servicos",
+        "name": "Serviços da Bruma Cafeteria",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cafés Especiais Preparados na Hora",
+              "description": "Extrações precisas em espresso, V60, Aeropress, Chemex e cold brew com grãos de torra fresca.",
+              "url": "https://brumacafeteria.com.br/#servicos",
+              "provider": {
+                "@id": "https://brumacafeteria.com.br/#negocio"
+              },
+              "areaServed": {
+                "@id": "https://brumacafeteria.com.br/#curitiba"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Grãos Torrados Artesanalmente",
+              "description": "Pacotes de 250g e 500g de microlotes rastreados, vendidos em grãos ou moídos na hora para o seu método.",
+              "url": "https://brumacafeteria.com.br/#servicos",
+              "provider": {
+                "@id": "https://brumacafeteria.com.br/#negocio"
+              },
+              "areaServed": {
+                "@id": "https://brumacafeteria.com.br/#curitiba"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Padaria e Confeitaria de Fermentação Natural",
+              "description": "Pães rústicos, croissants folhados, cinnamon rolls e opções veganas e sem glúten assadas diariamente.",
+              "url": "https://brumacafeteria.com.br/#servicos",
+              "provider": {
+                "@id": "https://brumacafeteria.com.br/#negocio"
+              },
+              "areaServed": {
+                "@id": "https://brumacafeteria.com.br/#curitiba"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Kits e Encomendas Corporativas",
+              "description": "Cestas de café da manhã e kits personalizados sob encomenda via WhatsApp para presentes ou reuniões.",
+              "url": "https://brumacafeteria.com.br/#servicos",
+              "provider": {
+                "@id": "https://brumacafeteria.com.br/#negocio"
+              },
+              "areaServed": {
+                "@id": "https://brumacafeteria.com.br/#curitiba"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://brumacafeteria.com.br/#faq",
+      "url": "https://brumacafeteria.com.br/#faq",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://brumacafeteria.com.br/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é a faixa de preço dos cafés e produtos na Bruma Cafeteria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nossos itens variam de R$ 12 a R$ 85, considerando bebidas e pães para consumo no local, pacotes de grãos torrados e kits. Para valores exatos do dia ou encomendas, basta chamar no WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde fica a cafeteria no Batel Curitiba e como chegar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estamos na Alameda Prudente de Moraes, 1142, no Batel, em Curitiba. Você pode usar o mapa da página ou abrir o link do Google Maps para traçar sua rota de carro, bicicleta ou transporte público."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o horário de funcionamento da Bruma Cafeteria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Funcionamos de terça a sexta-feira, das 08h às 19h, e aos sábados e domingos, das 08h30 às 18h. Fechamos às segundas-feiras para organização e bastidores da casa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A Bruma Cafeteria é uma boa cafeteria para trabalhar em Curitiba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, contamos com ambiente tranquilo, Wi-Fi de alta velocidade e tomadas nas mesas para quem precisa trabalhar ou estudar. Se quiser confirmar movimento em algum horário específico, fale com a equipe no WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês oferecem cafeteria com opções veganas e sem glúten em Curitiba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, produzimos diariamente opções veganas, sem lactose e sem glúten na nossa linha de padaria e confeitaria. Como a fornada varia ao longo do dia, você pode consultar o cardápio do momento pelo WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a torrefação artesanal de café e a compra de grãos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fazemos torra própria toda terça-feira em pequenos lotes com grãos do Sul de Minas e do Cerrado Mineiro. Vendemos pacotes de 250g e 500g em grãos ou moídos na hora para espresso, coador, V60, Aeropress ou prensa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso entender de café especial para pedir na casa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não precisa ter experiência prévia nem saber termos técnicos. Nossos baristas orientam você de forma simples para escolher uma bebida equilibrada, seja mais suave, doce ou intensa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como fazer um pedido ou reservar um kit pelo WhatsApp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Basta clicar em \"Falar no WhatsApp\" e enviar sua mensagem com o que procura ou a data desejada. Nossa equipe responde diretamente pelo chat para alinhar disponibilidade e retirada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais formas de pagamento são aceitas na loja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consulte diretamente a equipe no balcão ou pelo WhatsApp para confirmar as opções de pagamento vigentes no dia da visita ou encomenda. Assim você já organiza tudo com tranquilidade."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://brumacafeteria.com.br/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://brumacafeteria.com.br/"
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -649,23 +944,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,[
   <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg>
 </a>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Qual é a faixa de preço dos cafés e produtos na Bruma Cafeteria?", "acceptedAnswer": {"@type": "Answer", "text": "Nossos itens variam de R$ 12 a R$ 85, considerando bebidas e pães para consumo no local, pacotes de grãos torrados e kits. Para valores exatos do dia ou encomendas, basta chamar no WhatsApp."}},
-    {"@type": "Question", "name": "Onde fica a cafeteria no Batel Curitiba e como chegar?", "acceptedAnswer": {"@type": "Answer", "text": "Estamos na Alameda Prudente de Moraes, 1142, no Batel, em Curitiba. Você pode usar o mapa da página ou abrir o link do Google Maps para traçar sua rota de carro, bicicleta ou transporte público."}},
-    {"@type": "Question", "name": "Qual é o horário de funcionamento da Bruma Cafeteria?", "acceptedAnswer": {"@type": "Answer", "text": "Funcionamos de terça a sexta-feira, das 08h às 19h, e aos sábados e domingos, das 08h30 às 18h. Fechamos às segundas-feiras para organização e bastidores da casa."}},
-    {"@type": "Question", "name": "A Bruma Cafeteria é uma boa cafeteria para trabalhar em Curitiba?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, contamos com ambiente tranquilo, Wi-Fi de alta velocidade e tomadas nas mesas para quem precisa trabalhar ou estudar. Se quiser confirmar movimento em algum horário específico, fale com a equipe no WhatsApp."}},
-    {"@type": "Question", "name": "Vocês oferecem cafeteria com opções veganas e sem glúten em Curitiba?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, produzimos diariamente opções veganas, sem lactose e sem glúten na nossa linha de padaria e confeitaria. Como a fornada varia ao longo do dia, você pode consultar o cardápio do momento pelo WhatsApp."}},
-    {"@type": "Question", "name": "Como funciona a torrefação artesanal de café e a compra de grãos?", "acceptedAnswer": {"@type": "Answer", "text": "Fazemos torra própria toda terça-feira em pequenos lotes com grãos do Sul de Minas e do Cerrado Mineiro. Vendemos pacotes de 250g e 500g em grãos ou moídos na hora para espresso, coador, V60, Aeropress ou prensa."}},
-    {"@type": "Question", "name": "Preciso entender de café especial para pedir na casa?", "acceptedAnswer": {"@type": "Answer", "text": "Não precisa ter experiência prévia nem saber termos técnicos. Nossos baristas orientam você de forma simples para escolher uma bebida equilibrada, seja mais suave, doce ou intensa."}},
-    {"@type": "Question", "name": "Como fazer um pedido ou reservar um kit pelo WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Basta clicar em \"Falar no WhatsApp\" e enviar sua mensagem com o que procura ou a data desejada. Nossa equipe responde diretamente pelo chat para alinhar disponibilidade e retirada."}},
-    {"@type": "Question", "name": "Quais formas de pagamento são aceitas na loja?", "acceptedAnswer": {"@type": "Answer", "text": "Consulte diretamente a equipe no balcão ou pelo WhatsApp para confirmar as opções de pagamento vigentes no dia da visita ou encomenda. Assim você já organiza tudo com tranquilidade."}}
-  ]
-}
-</script>
 <script src="/assets/js/script.js" defer></script>
 </body>
 </html>
