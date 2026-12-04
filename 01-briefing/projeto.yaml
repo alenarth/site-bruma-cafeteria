@@ -1,0 +1,78 @@
+# DADOS DO PROJETO
+empresa:
+  nome: "Bruma Cafeteria"
+  cnpj: "48.392.710/0001-54"
+  segmento: "Cafeteria de cafés especiais, torrefação artesanal e padaria de fermentação natural"
+  slogan: "O tempo certo de cada grão."
+  cidade: "Curitiba"
+  estado: "PR"
+  pais: "BR"
+  telefone: "(41) 3042-8810"
+  whatsapp: "5541998743210"
+  endereco: "Alameda Prudente de Moraes, 1142 - Batel, Curitiba - PR, 80430-220"
+  horario: "Terça a Sexta: 08h às 19h | Sábado e Domingo: 08h30 às 18h | Segunda: Fechado"
+  faixa_preco: "R$ 12 a R$ 85"
+  bairros_atendidos: "Batel, Água Verde, Bigorrilho, Centro e Mercês"
+  google_maps_iframe: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.189!2d-49.284!3d-25.437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDI2JzEzLjIiUyA0OcKwMTcnMDIuNCJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+  gmn:
+    link_perfil: "https://g.page/bruma-cafeteria-curitiba"
+    nota: "4.9"
+    total_avaliacoes: "318"
+  logo_path: "/assets/img/logo.png"
+  redes_sociais:
+    instagram: "https://instagram.com/brumacafeteria"
+    facebook: "https://facebook.com/brumacafeteria"
+
+branding:
+  tom: "Acolhedor, minimalista, sensorial e próximo, sem linguagem esnobe"
+  paleta:
+    primaria: "#442508"
+    secundaria: "#3B523A"
+    fundo: "#F5EAD6"
+    texto: "#442508"
+
+seo:
+  palavra_chave_principal: "cafeteria de cafés especiais em Curitiba"
+  palavras_secundarias:
+    - "cafeteria no Batel Curitiba"
+    - "torrefação artesanal Curitiba"
+    - "café especial e padaria artesanal"
+    - "cafeteria para trabalhar em Curitiba"
+  area_atuacao: "Batel, Água Verde, Bigorrilho, Centro e Mercês - Curitiba/PR"
+
+servicos:
+  - nome: "Cafés Especiais Preparados na Hora"
+    descricao: "Extrações precisas em espresso, V60, Aeropress, Chemex e cold brew com grãos de torra fresca."
+    slug: "cafes-especiais"
+  - nome: "Grãos Torrados Artesanalmente"
+    descricao: "Pacotes de 250g e 500g de microlotes rastreados, vendidos em grãos ou moídos na hora para o seu método."
+    slug: "graos-torrados"
+  - nome: "Padaria e Confeitaria de Fermentação Natural"
+    descricao: "Pães rústicos, croissants folhados, cinnamon rolls e opções veganas e sem glúten assadas diariamente."
+    slug: "padaria-artesanal"
+  - nome: "Kits e Encomendas Corporativas"
+    descricao: "Cestas de café da manhã e kits personalizados sob encomenda via WhatsApp para presentes ou reuniões."
+    slug: "kits-encomendas"
+
+diferenciais:
+  - "Torra própria realizada toda terça-feira em pequenos lotes"
+  - "Rastreabilidade direta de produtores premiados do Sul de Minas e Cerrado Mineiro"
+  - "Ambiente tranquilo com Wi-Fi de alta velocidade e tomadas acessíveis para trabalho remoto"
+  - "Opções veganas, sem lactose e sem glúten produzidas diariamente"
+
+prova_social:
+  - autor: "Mariana S. (Google)"
+    texto: "O melhor filtrado do Batel. O croissant de amêndoas chega quentinho e os baristas explicam cada grão sem complicação."
+    nota: 5
+  - autor: "Lucas T. (Google)"
+    texto: "Ambiente silencioso, luz natural incrível e Wi-Fi estável. Meu lugar favorito em Curitiba para trabalhar à tarde."
+    nota: 5
+  - autor: "Fernanda R. (Instagram)"
+    texto: "Compro o pacote de 250g toda semana para fazer na V60 em casa. Café sempre fresco e atendimento impecável."
+    nota: 5
+
+cta_principal: "Falar no WhatsApp"
+
+dominio: "https://brumacafeteria.com.br"
+
+tipo_site: "one-page"

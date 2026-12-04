@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cafeteria de Cafés Especiais em Curitiba | Bruma Cafeteria</title>
+<meta name="description" content="Cafeteria de cafés especiais em Curitiba com torra própria toda terça, pães de fermentação natural e Wi-Fi para trabalhar no Batel. Peça pelo WhatsApp.">
+<meta name="keywords" content="cafeteria de cafés especiais em Curitiba, cafeteria no Batel Curitiba, cafeteria para trabalhar em Curitiba, torrefação de café Curitiba, torrefação artesanal Curitiba, comprar café especial em Curitiba, padaria artesanal Curitiba, café da manhã no Batel, cafeteria com opções veganas e sem glúten Curitiba">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://brumacafeteria.com.br/">
+<meta name="theme-color" content="#442508">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Bruma Cafeteria">
+<meta property="og:title" content="Cafeteria de Cafés Especiais em Curitiba | Bruma Cafeteria">
+<meta property="og:description" content="O tempo certo de cada grão: cafés especiais preparados na hora, torra própria e padaria de fermentação natural no Batel, Curitiba.">
+<meta property="og:url" content="https://brumacafeteria.com.br/">
+<meta property="og:image" content="https://brumacafeteria.com.br/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da Bruma Cafeteria com o slogan O tempo certo de cada grão">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cafeteria de Cafés Especiais em Curitiba | Bruma Cafeteria">
+<meta name="twitter:description" content="O tempo certo de cada grão: cafés especiais preparados na hora, torra própria e padaria de fermentação natural no Batel, Curitiba.">
+<meta name="twitter:image" content="https://brumacafeteria.com.br/assets/img/og-image.jpg">
+<meta name="twitter:image:alt" content="Logo da Bruma Cafeteria com o slogan O tempo certo de cada grão">
+
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/outfit-600.woff2" crossorigin>
+
+<style>
+/* == BASE == */
+@font-face{font-family:'Outfit';src:url('/assets/fonts/outfit-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Outfit';src:url('/assets/fonts/outfit-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Outfit';src:url('/assets/fonts/outfit-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+:root{
+  --primaria:#442508;--secundaria:#3B523A;--fundo:#F5EAD6;--texto:#442508;--destaque:#B07A3E;
+  --esp-1:8px;--esp-2:16px;--esp-3:24px;--esp-4:32px;--esp-6:48px;--esp-8:64px;--esp-12:96px;
+  --fonte-xs:14px;--fonte-base:16px;--fonte-md:18px;--fonte-lg:24px;--fonte-xl:32px;--fonte-2xl:clamp(36px,5vw,56px);
+  --raio-sm:12px;--raio-lg:24px;
+  --sombra-1:0 8px 24px rgba(68,37,8,.08);--sombra-2:0 16px 48px rgba(68,37,8,.18);
+  --header-h:80px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:var(--fonte-base);line-height:1.6;color:var(--texto);background:var(--fundo)}
+[hidden]{display:none!important}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3{margin:0;line-height:1.15;font-weight:600}
+p{margin:0}
+a{color:inherit}
+.container{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.pular-link{position:absolute;left:var(--esp-2);top:-100px;z-index:100;padding:var(--esp-1) var(--esp-2);background:var(--primaria);color:var(--fundo);border-radius:var(--raio-sm);text-decoration:none}
+.pular-link:focus{top:var(--esp-2)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--secundaria);outline-offset:3px}
+.tema-escuro a:focus-visible,.tema-escuro button:focus-visible{outline-color:var(--fundo)}
+.icone{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--esp-1);min-height:48px;padding:var(--esp-1) var(--esp-3);border:2px solid transparent;border-radius:var(--raio-sm);font:inherit;font-weight:500;line-height:1.15;text-align:center;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,box-shadow .2s}
+.btn-primario{background:var(--primaria);color:var(--fundo)}
+.btn-primario:hover{background:var(--secundaria)}
+.btn-claro{background:var(--fundo);color:var(--primaria)}
+.btn-claro:hover{background:var(--secundaria);color:var(--fundo)}
+.btn-contorno-claro{border-color:var(--fundo);color:var(--fundo)}
+.btn-contorno-claro:hover{background:var(--fundo);color:var(--primaria)}
+.cabecalho{position:sticky;top:0;z-index:50;background:var(--fundo);box-shadow:var(--sombra-1)}
+.cabecalho-barra{display:flex;align-items:center;justify-content:space-between;gap:var(--esp-3);height:var(--header-h)}
+.logo{display:inline-flex;align-items:center;min-height:44px}
+.logo img{width:161px;height:56px}
+.nav-desktop{display:none}
+.nav-lista{display:flex;gap:var(--esp-1);margin:0;padding:0;list-style:none}
+.nav-lista a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--esp-2);border-radius:var(--raio-sm);font-weight:500;text-decoration:none;transition:color .2s}
+.nav-lista a:hover{color:var(--secundaria)}
+.cabecalho-acoes{display:flex;align-items:center;gap:var(--esp-2)}
+.cabecalho-cta{display:none}
+.menu-mobile summary{display:grid;place-items:center;width:48px;height:48px;border-radius:var(--raio-sm);color:var(--primaria);cursor:pointer;list-style:none}
+.menu-mobile summary::-webkit-details-marker{display:none}
+.menu-mobile summary .icone{width:32px;height:32px}
+.menu-mobile .icone-fechar,.menu-mobile[open] .icone-abrir{display:none}
+.menu-mobile[open] .icone-fechar{display:block}
+.menu-painel{position:absolute;top:var(--header-h);left:0;right:0;padding:var(--esp-2) 0 var(--esp-3);background:var(--fundo);box-shadow:var(--sombra-2)}
+.menu-painel ul{margin:0;padding:0;list-style:none}
+.menu-painel a:not(.btn){display:flex;align-items:center;min-height:48px;padding:0 var(--esp-3);font-size:var(--fonte-md);font-weight:500;text-decoration:none}
+.menu-painel .btn{margin:var(--esp-2) var(--esp-3) 0}
+.whatsapp-flutuante{position:fixed;right:var(--esp-3);bottom:calc(var(--esp-3) + var(--banner-altura,0px));z-index:60;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--secundaria);color:var(--fundo);box-shadow:var(--sombra-2);transition:transform .2s,bottom .2s}
+.whatsapp-flutuante:hover{transform:scale(1.06)}
+.whatsapp-flutuante .icone{width:32px;height:32px}
+@media (min-width:768px){.cabecalho-cta{display:inline-flex}}
+@media (min-width:1024px){.nav-desktop{display:block}.menu-mobile{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* == FIM BASE == */
+/* == HERO == */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:var(--esp-8) 0 calc(var(--esp-8) + var(--esp-6));color:var(--fundo);background:var(--primaria)}
+.hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:78% 50%;animation:kenburns 24s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,rgba(68,37,8,.94) 0%,rgba(68,37,8,.88) 55%,rgba(68,37,8,.6) 100%)}
+.hero-conteudo{max-width:100%}
+.hero h1{margin-bottom:var(--esp-3);font-size:var(--fonte-2xl)}
+.hero-subtitulo{margin-bottom:var(--esp-4);font-size:var(--fonte-md)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:var(--esp-2);margin-bottom:var(--esp-3)}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+@media (min-width:768px){.hero-conteudo{max-width:65%}}
+@media (min-width:1024px){
+  .hero{padding:var(--esp-12) 0 calc(var(--esp-12) + var(--esp-8))}
+  .hero-conteudo{max-width:50%}
+  .hero-img{object-position:50% 50%}
+  .hero::after{background:linear-gradient(135deg,rgba(68,37,8,.94) 0%,rgba(68,37,8,.86) 45%,rgba(68,37,8,.1) 100%)}
+}
+/* == FIM HERO == */
+</style>
+<link rel="stylesheet" href="/assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "@id": "https://brumacafeteria.com.br/#negocio",
+  "name": "Bruma Cafeteria",
+  "slogan": "O tempo certo de cada grão.",
+  "description": "Cafeteria de cafés especiais, torrefação artesanal e padaria de fermentação natural",
+  "url": "https://brumacafeteria.com.br/",
+  "logo": "https://brumacafeteria.com.br/assets/img/logo.png",
+  "image": "https://brumacafeteria.com.br/assets/img/og-image.jpg",
+  "telephone": "+55 41 3042-8810",
+  "taxID": "48.392.710/0001-54",
+  "priceRange": "R$ 12 a R$ 85",
+  "servesCuisine": ["Cafés especiais", "Padaria de fermentação natural"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Alameda Prudente de Moraes, 1142 - Batel",
+    "addressLocality": "Curitiba",
+    "addressRegion": "PR",
+    "postalCode": "80430-220",
+    "addressCountry": "BR"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:30", "closes": "18:00"}
+  ],
+  "areaServed": [
+    {"@type": "Place", "name": "Batel, Curitiba - PR"},
+    {"@type": "Place", "name": "Água Verde, Curitiba - PR"},
+    {"@type": "Place", "name": "Bigorrilho, Curitiba - PR"},
+    {"@type": "Place", "name": "Centro, Curitiba - PR"},
+    {"@type": "Place", "name": "Mercês, Curitiba - PR"}
+  ],
+  "hasMap": "https://g.page/bruma-cafeteria-curitiba",
+  "sameAs": [
+    "https://instagram.com/brumacafeteria",
+    "https://facebook.com/brumacafeteria",
+    "https://g.page/bruma-cafeteria-curitiba"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.14-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.2 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.37l-.36-.22-3.74.99 1-3.65-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.82 11.82 0 0 0-3.48-8.41Z"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></symbol>
+  <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-chama" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></symbol>
+  <symbol id="i-xicara" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
+  <symbol id="i-grao" viewBox="0 0 24 24"><path d="M12 3c4.5 0 7.5 4 7.5 9s-3 9-7.5 9-7.5-4-7.5-9 3-9 7.5-9z"/><path d="M12 3c-2 3 2 6 0 9s2 6 0 9"/></symbol>
+  <symbol id="i-pao" viewBox="0 0 24 24"><path d="M2 22 16 8M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94ZM7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94ZM11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94ZM20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4ZM11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0ZM15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0ZM19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"/></symbol>
+  <symbol id="i-presente" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-rota" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/></symbol>
+  <symbol id="i-folha" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-sacola" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-telefone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+</svg>
+
+<header class="cabecalho">
+  <div class="container cabecalho-barra">
+    <a class="logo" href="#hero" aria-label="Bruma Cafeteria, voltar ao início">
+      <img src="/assets/img/logo-horizontal.webp" alt="Bruma Cafeteria" width="161" height="56">
+    </a>
+    <nav class="nav-desktop" aria-label="Menu principal">
+      <ul class="nav-lista">
+        <li><a href="#sobre">Quem Somos</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="cabecalho-acoes">
+      <a class="btn btn-primario cabecalho-cta" href="https://wa.me/5541998743210" target="_blank" rel="noopener">
+        <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar no WhatsApp
+      </a>
+      <details class="menu-mobile">
+        <summary aria-label="Abrir menu">
+          <svg class="icone icone-abrir" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icone icone-fechar" aria-hidden="true"><use href="#i-fechar"/></svg>
+        </summary>
+        <nav class="menu-painel" aria-label="Menu principal (celular)">
+          <ul>
+            <li><a href="#sobre">Quem Somos</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+          <a class="btn btn-primario" href="https://wa.me/5541998743210" target="_blank" rel="noopener">
+            <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar no WhatsApp
+          </a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- 1. HERO -->
+  <section id="hero" class="hero tema-escuro">
+    <img class="hero-img" src="/assets/img/hero-1600.webp"
+         srcset="/assets/img/hero-800.webp 800w, /assets/img/hero-1600.webp 1600w"
+         sizes="100vw" alt="Xícara de cappuccino com latte art em forma de coração sobre balcão de madeira"
+         width="1600" height="1000" fetchpriority="high">
+    <div class="container">
+      <div class="hero-conteudo">
+        <h1>Cafeteria de Cafés Especiais em Curitiba: Torra Fresca e Pães</h1>
+        <p class="hero-subtitulo">Na Bruma Cafeteria, cada xícara é preparada na hora com microlotes de torra própria e pães de fermentação natural assados no dia. Ideal para quem busca desacelerar, escolher um café sem complicação ou trabalhar com calma no Batel. Venha viver o tempo certo de cada grão em Curitiba.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-claro" href="https://wa.me/5541998743210" target="_blank" rel="noopener">
+            <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar no WhatsApp
+          </a>
+          <a class="btn btn-contorno-claro" href="#servicos">Conhecer nossos serviços</a>
+        </div>
+        <p class="hero-apoio">Atendimento direto pelo WhatsApp para tirar dúvidas, reservar kits ou combinar retirada.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. BARRA DE CREDIBILIDADE -->
+  <section id="credibilidade" class="credibilidade" aria-label="Destaques da Bruma Cafeteria">
+    <div class="container">
+      <div class="credibilidade-card">
+        <ul class="credibilidade-destaque tema-escuro">
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg></span>
+            <div><strong>Nota 4.9 no Google</strong><span>Avaliação média dos clientes da casa</span></div>
+          </li>
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg></span>
+            <div><strong>+318 avaliações</strong><span>Opiniões reais no Google Meu Negócio</span></div>
+          </li>
+        </ul>
+        <ul class="credibilidade-itens">
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-chama"/></svg></span>
+            <div><strong>Torra própria toda terça-feira</strong><span>Pequenos lotes de produtores do Sul de Minas e Cerrado Mineiro</span></div>
+          </li>
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-wifi"/></svg></span>
+            <div><strong>Wi-Fi rápido e tomadas nas mesas</strong><span>Estrutura pensada para trabalho remoto e encontros tranquilos</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. QUEM SOMOS -->
+  <section id="sobre" class="secao">
+    <div class="container sobre-grid">
+      <div class="sobre-texto">
+        <h2 class="titulo-secao">Torrefação Artesanal em Curitiba Feita no Tempo Certo</h2>
+        <p>A Bruma Cafeteria nasceu para unir a precisão dos cafés especiais com a simplicidade de um espaço acolhedor no Batel. Fazemos torra própria toda terça-feira em pequenos lotes, trabalhando com rastreabilidade direta de produtores do Sul de Minas e do Cerrado Mineiro.</p>
+        <p>Ao lado dos cafés, nossa padaria e confeitaria de fermentação natural entrega pães rústicos, croissants e massas assadas diariamente, com opções veganas, sem lactose e sem glúten. Tudo é pensado para atender tanto quem entende de métodos de extração quanto quem quer apenas uma boa indicação sem termos difíceis.</p>
+        <p>Nosso espaço atende moradores e profissionais da região que valorizam sabor fresco, calma e atenção genuína — seja para uma pausa no dia ou para trabalhar com tranquilidade.</p>
+        <a class="btn btn-primario" href="#contato">Fale conosco</a>
+      </div>
+      <figure class="sobre-figura">
+        <img src="/assets/img/sobre-900.webp"
+             srcset="/assets/img/sobre-500.webp 500w, /assets/img/sobre-900.webp 900w"
+             sizes="(max-width: 1023px) 100vw, 55vw"
+             alt="Cliente à mesa com um cappuccino servido em bandeja com biscoitos"
+             width="900" height="760" loading="lazy">
+        <div class="selo"><strong>Torra própria</strong><span>toda terça-feira</span></div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4. SERVIÇOS -->
+  <section id="servicos" class="secao secao-alt">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2 class="titulo-secao">Nossos Serviços em Cafés Especiais, Grãos e Padaria</h2>
+      </div>
+      <div class="servicos-grid">
+        <article class="servico-card">
+          <img src="/assets/img/servico-1-900.webp"
+               srcset="/assets/img/servico-1-500.webp 500w, /assets/img/servico-1-900.webp 900w"
+               sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 25vw"
+               alt="Latte em camadas servido em copo de vidro com chantili e biscoito"
+               width="900" height="600" loading="lazy">
+          <div class="servico-corpo">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-xicara"/></svg></span>
+            <h3>Cafés Especiais Preparados na Hora</h3>
+            <p>Extrações feitas sob medida em espresso, V60, Aeropress, Chemex e cold brew com grãos de torra fresca. Se você não sabe qual perfil escolher, nossa equipe ajuda a encontrar uma xícara equilibrada, do seu jeito.</p>
+            <a class="btn-link" href="https://wa.me/5541998743210?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20caf%C3%A9s%20preparados%20na%20hora" target="_blank" rel="noopener">Falar no WhatsApp<svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="servico-card">
+          <img src="/assets/img/servico-2-900.webp"
+               srcset="/assets/img/servico-2-500.webp 500w, /assets/img/servico-2-900.webp 900w"
+               sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 25vw"
+               alt="Cafeteira italiana e caneca de café sobre pano listrado em mesa de madeira"
+               width="900" height="600" loading="lazy">
+          <div class="servico-corpo">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-grao"/></svg></span>
+            <h3>Grãos Torrados Artesanalmente</h3>
+            <p>Pacotes de 250g e 500g de microlotes selecionados, disponíveis em grãos inteiros ou moídos na hora para o método que você usa em casa. Torra semanal em pequenos lotes para manter aroma e dulçor em dia.</p>
+            <a class="btn-link" href="https://wa.me/5541998743210?text=Ol%C3%A1!%20Gostaria%20de%20ver%20os%20gr%C3%A3os%20torrados%20dispon%C3%ADveis" target="_blank" rel="noopener">Falar no WhatsApp<svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="servico-card">
+          <img src="/assets/img/servico-3-900.webp"
+               srcset="/assets/img/servico-3-500.webp 500w, /assets/img/servico-3-900.webp 900w"
+               sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 25vw"
+               alt="Macarons de chocolate em pires de cerâmica ao lado de uma xícara de café"
+               width="900" height="600" loading="lazy">
+          <div class="servico-corpo">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-pao"/></svg></span>
+            <h3>Padaria e Confeitaria de Fermentação Natural</h3>
+            <p>Pães rústicos, croissants folhados, cinnamon rolls e opções veganas e sem glúten saem do forno todos os dias. Combinam perfeitamente com seu filtrado ou espresso da manhã e da tarde.</p>
+            <a class="btn-link" href="https://wa.me/5541998743210?text=Ol%C3%A1!%20Quero%20saber%20as%20op%C3%A7%C3%B5es%20de%20padaria%20e%20sem%20gl%C3%BAten%20de%20hoje" target="_blank" rel="noopener">Falar no WhatsApp<svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="servico-card">
+          <img src="/assets/img/servico-4-900.webp"
+               srcset="/assets/img/servico-4-500.webp 500w, /assets/img/servico-4-900.webp 900w"
+               sizes="(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 25vw"
+               alt="Cesta de café da manhã montada sob encomenda pela Bruma Cafeteria"
+               width="900" height="600" loading="lazy">
+          <div class="servico-corpo">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-presente"/></svg></span>
+            <h3>Kits e Encomendas Corporativas</h3>
+            <p>Montamos cestas de café da manhã e kits personalizados sob encomenda via WhatsApp para reuniões, equipes ou presentes. Praticidade para receber bem ou surpreender alguém em Curitiba.</p>
+            <a class="btn-link" href="https://wa.me/5541998743210?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20um%20kit%20ou%20cesta" target="_blank" rel="noopener">Falar no WhatsApp<svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <div class="servicos-fechamento">
+        <p>Quer reservar pacotes de café, confirmar disponibilidade de mesas ou montar uma encomenda personalizada?</p>
+        <a class="btn btn-primario" href="https://wa.me/5541998743210" target="_blank" rel="noopener">
+          <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. BENEFÍCIOS -->
+  <section id="beneficios" class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2 class="titulo-secao">Por que escolher a Bruma Cafeteria?</h2>
+      </div>
+      <ul class="beneficios-grid">
+        <li class="beneficio-card">
+          <svg class="icone" aria-hidden="true"><use href="#i-chama"/></svg>
+          <div><h3>Torra própria toda terça-feira</h3><p>Trabalhamos com lotes pequenos para entregar cafés frescos, sem longos períodos de estoque.</p></div>
+        </li>
+        <li class="beneficio-card">
+          <svg class="icone" aria-hidden="true"><use href="#i-rota"/></svg>
+          <div><h3>Rastreabilidade direta de origem</h3><p>Nossos grãos vêm de produtores do Sul de Minas e do Cerrado Mineiro, com procedência clara.</p></div>
+        </li>
+        <li class="beneficio-card">
+          <svg class="icone" aria-hidden="true"><use href="#i-wifi"/></svg>
+          <div><h3>Estrutura para trabalho remoto</h3><p>Ambiente tranquilo, Wi-Fi de alta velocidade e tomadas acessíveis nas mesas para manter seu ritmo.</p></div>
+        </li>
+        <li class="beneficio-card">
+          <svg class="icone" aria-hidden="true"><use href="#i-folha"/></svg>
+          <div><h3>Padaria inclusiva todos os dias</h3><p>Preparamos opções veganas, sem lactose e sem glúten junto aos clássicos de fermentação natural.</p></div>
+        </li>
+        <li class="beneficio-card">
+          <svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg>
+          <div><h3>Atendimento sem complicação</h3><p>Explicamos notas, métodos e moagens em linguagem simples, sem exigir conhecimento prévio.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. COMO FUNCIONA -->
+  <section id="como-funciona" class="secao secao-alt">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2 class="titulo-secao">Como funciona nosso atendimento</h2>
+      </div>
+      <ol class="passos">
+        <li class="passo" tabindex="0">
+          <div class="passo-giro">
+            <div class="passo-frente">
+              <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-conversa"/></svg></span>
+              <span class="passo-numero" aria-hidden="true">01</span>
+              <h3>Escolha no balcão ou pelo WhatsApp</h3>
+            </div>
+            <p class="passo-descricao">Você pode visitar a casa no Batel ou chamar no WhatsApp para tirar dúvidas, consultar grãos ou encomendar kits.</p>
+          </div>
+        </li>
+        <li class="passo" tabindex="0">
+          <div class="passo-giro">
+            <div class="passo-frente">
+              <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-grao"/></svg></span>
+              <span class="passo-numero" aria-hidden="true">02</span>
+              <h3>Preparo ou moagem na hora</h3>
+            </div>
+            <p class="passo-descricao">Seus cafés são extraídos no momento do pedido e os pacotes podem ser moídos conforme seu método doméstico.</p>
+          </div>
+        </li>
+        <li class="passo" tabindex="0">
+          <div class="passo-giro">
+            <div class="passo-frente">
+              <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-sacola"/></svg></span>
+              <span class="passo-numero" aria-hidden="true">03</span>
+              <h3>Retirada rápida ou experiência na casa</h3>
+            </div>
+            <p class="passo-descricao">Aproveite o espaço com calma ou retire seu pedido sem fila e sem burocracia.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 7. DEPOIMENTOS -->
+  <section id="depoimentos" class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2 class="titulo-secao">O que nossos clientes dizem</h2>
+        <div class="estrelas estrelas-grandes" role="img" aria-label="Nota 4.9 no Google">
+          <svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>
+        </div>
+      </div>
+      <div class="depoimentos-trilho" tabindex="0" role="region" aria-label="Depoimentos de clientes">
+        <figure class="depoimento">
+          <span class="avatar" aria-hidden="true">M</span>
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
+            <svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>
+          </div>
+          <blockquote><p>"O melhor filtrado do Batel. O croissant de amêndoas chega quentinho e os baristas explicam cada grão sem complicação."</p></blockquote>
+          <figcaption><strong>Mariana</strong> · Avaliação no Google</figcaption>
+        </figure>
+        <figure class="depoimento">
+          <span class="avatar" aria-hidden="true">L</span>
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
+            <svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>
+          </div>
+          <blockquote><p>"Ambiente silencioso, luz natural incrível e Wi-Fi estável. Meu lugar favorito em Curitiba para trabalhar à tarde."</p></blockquote>
+          <figcaption><strong>Lucas</strong> · Avaliação no Google</figcaption>
+        </figure>
+        <figure class="depoimento">
+          <span class="avatar" aria-hidden="true">F</span>
+          <div class="estrelas" role="img" aria-label="5 de 5 estrelas">
+            <svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg><svg class="icone" aria-hidden="true"><use href="#i-estrela"/></svg>
+          </div>
+          <blockquote><p>"Compro o pacote de 250g toda semana para fazer na V60 em casa. Café sempre fresco e atendimento impecável."</p></blockquote>
+          <figcaption><strong>Fernanda</strong> · Avaliação no Instagram</figcaption>
+        </figure>
+      </div>
+      <div class="depoimentos-cta">
+        <a class="btn btn-contorno" href="https://g.page/bruma-cafeteria-curitiba" target="_blank" rel="noopener">Ver todas as avaliações no Google<svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ÁREA DE ATUAÇÃO -->
+  <section id="area-atuacao" class="secao secao-alt">
+    <div class="container area-grid">
+      <div class="mapa tema-escuro" data-mapa
+           data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.189!2d-49.284!3d-25.437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDI2JzEzLjIiUyA0OcKwMTcnMDIuNCJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+           data-titulo="Mapa: Bruma Cafeteria na Alameda Prudente de Moraes, 1142 - Batel, Curitiba">
+        <div class="mapa-placeholder">
+          <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-pin"/></svg></span>
+          <p class="mapa-endereco"><strong>Bruma Cafeteria</strong><br>Alameda Prudente de Moraes, 1142 - Batel, Curitiba - PR, 80430-220</p>
+          <button class="btn btn-claro" type="button" data-carregar-mapa hidden>Carregar mapa do Google</button>
+          <p class="mapa-aviso" data-carregar-mapa-aviso hidden>Ao carregar o mapa, o Google pode gravar cookies no seu navegador. Veja a <a href="/privacidade.html">Política de Privacidade</a>.</p>
+          <noscript><a class="btn btn-claro" href="https://g.page/bruma-cafeteria-curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a></noscript>
+        </div>
+      </div>
+      <div class="area-texto">
+        <h2 class="titulo-secao">Cafeteria no Batel e Região de Curitiba</h2>
+        <p>Estamos na Alameda Prudente de Moraes, 1142, no Batel, em Curitiba (PR), com atendimento presencial de terça a domingo. Atendemos clientes do próprio Batel e das regiões próximas — como Água Verde, Bigorrilho, Centro e Mercês — tanto na loja quanto nas consultas e encomendas via WhatsApp.</p>
+        <ul class="contato-lista">
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <div><strong>Endereço</strong><span>Alameda Prudente de Moraes, 1142 - Batel, Curitiba - PR, 80430-220</span></div>
+          </li>
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-relogio"/></svg></span>
+            <div><strong>Horário</strong><span>Terça a Sexta: 08h às 19h | Sábado e Domingo: 08h30 às 18h | Segunda: Fechado</span></div>
+          </li>
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-telefone"/></svg></span>
+            <div><strong>Telefone</strong><a href="tel:+554130428810">(41) 3042-8810</a></div>
+          </li>
+          <li class="item-icone">
+            <span class="icone-circulo"><svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+            <div><strong>WhatsApp</strong><a href="https://wa.me/5541998743210" target="_blank" rel="noopener">+55 (41) 99874-3210</a></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section id="faq" class="secao">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <h2 class="titulo-secao">Perguntas Frequentes sobre cafeteria de cafés especiais em Curitiba</h2>
+      </div>
+      <div class="faq-lista">
+        <details class="faq-item">
+          <summary><h3>Qual é a faixa de preço dos cafés e produtos na Bruma Cafeteria?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Nossos itens variam de R$ 12 a R$ 85, considerando bebidas e pães para consumo no local, pacotes de grãos torrados e kits. Para valores exatos do dia ou encomendas, basta chamar no WhatsApp.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>Onde fica a cafeteria no Batel Curitiba e como chegar?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Estamos na Alameda Prudente de Moraes, 1142, no Batel, em Curitiba. Você pode usar o mapa da página ou abrir o link do Google Maps para traçar sua rota de carro, bicicleta ou transporte público.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>Qual é o horário de funcionamento da Bruma Cafeteria?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Funcionamos de terça a sexta-feira, das 08h às 19h, e aos sábados e domingos, das 08h30 às 18h. Fechamos às segundas-feiras para organização e bastidores da casa.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>A Bruma Cafeteria é uma boa cafeteria para trabalhar em Curitiba?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Sim, contamos com ambiente tranquilo, Wi-Fi de alta velocidade e tomadas nas mesas para quem precisa trabalhar ou estudar. Se quiser confirmar movimento em algum horário específico, fale com a equipe no WhatsApp.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>Vocês oferecem cafeteria com opções veganas e sem glúten em Curitiba?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Sim, produzimos diariamente opções veganas, sem lactose e sem glúten na nossa linha de padaria e confeitaria. Como a fornada varia ao longo do dia, você pode consultar o cardápio do momento pelo WhatsApp.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>Como funciona a torrefação artesanal de café e a compra de grãos?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Fazemos torra própria toda terça-feira em pequenos lotes com grãos do Sul de Minas e do Cerrado Mineiro. Vendemos pacotes de 250g e 500g em grãos ou moídos na hora para espresso, coador, V60, Aeropress ou prensa.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>Preciso entender de café especial para pedir na casa?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Não precisa ter experiência prévia nem saber termos técnicos. Nossos baristas orientam você de forma simples para escolher uma bebida equilibrada, seja mais suave, doce ou intensa.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>Como fazer um pedido ou reservar um kit pelo WhatsApp?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Basta clicar em "Falar no WhatsApp" e enviar sua mensagem com o que procura ou a data desejada. Nossa equipe responde diretamente pelo chat para alinhar disponibilidade e retirada.</p>
+        </details>
+        <details class="faq-item">
+          <summary><h3>Quais formas de pagamento são aceitas na loja?</h3><span class="faq-sinal" aria-hidden="true">+</span></summary>
+          <p>Consulte diretamente a equipe no balcão ou pelo WhatsApp para confirmar as opções de pagamento vigentes no dia da visita ou encomenda. Assim você já organiza tudo com tranquilidade.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CTA FINAL / CONTATO -->
+  <section id="contato" class="secao contato tema-escuro">
+    <img class="contato-img" src="/assets/img/contato-1600.webp"
+         srcset="/assets/img/contato-800.webp 800w, /assets/img/contato-1600.webp 1600w"
+         sizes="100vw" alt="Mesa de cafeteria com latte, vaso de flores e sofá ao fundo"
+         width="1600" height="900" loading="lazy">
+    <div class="container contato-alinhamento">
+      <div class="contato-conteudo">
+        <h2 class="titulo-secao">Pronto para tomar um bom café ou encomendar seus grãos?</h2>
+        <p>As fornadas e os lotes de torra semanal têm disponibilidade diária, então vale falar com a gente antes de sair ou garantir seu pedido. Chame no WhatsApp ou ligue para falar direto com a equipe.</p>
+        <div class="contato-ctas">
+          <a class="btn btn-claro" href="https://wa.me/5541998743210" target="_blank" rel="noopener">
+            <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg>Falar no WhatsApp
+          </a>
+          <a class="btn btn-contorno-claro" href="tel:+554130428810">
+            <svg class="icone" aria-hidden="true"><use href="#i-telefone"/></svg>Ligar agora
+          </a>
+        </div>
+        <p class="contato-apoio">Respondemos em até 30 minutos dentro do horário de funcionamento.</p>
+        <ul class="contato-dados">
+          <li><strong>Endereço:</strong> Alameda Prudente de Moraes, 1142 - Batel, Curitiba - PR, 80430-220</li>
+          <li><strong>Telefone:</strong> <a href="tel:+554130428810">(41) 3042-8810</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/5541998743210" target="_blank" rel="noopener">+55 (41) 99874-3210</a></li>
+          <li><strong>Horário:</strong> Terça a Sexta: 08h às 19h | Sábado e Domingo: 08h30 às 18h | Segunda: Fechado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape tema-escuro">
+  <div class="container">
+    <div class="rodape-grid">
+      <div class="rodape-marca">
+        <a class="logo" href="#hero" aria-label="Bruma Cafeteria, voltar ao início">
+          <img src="/assets/img/logo-horizontal-clara.webp" alt="Bruma Cafeteria" width="161" height="56" loading="lazy">
+        </a>
+        <p class="rodape-titulo">Redes sociais</p>
+        <ul class="redes">
+          <li><a href="https://instagram.com/brumacafeteria" target="_blank" rel="noopener" aria-label="Instagram da Bruma Cafeteria"><svg class="icone" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="https://facebook.com/brumacafeteria" target="_blank" rel="noopener" aria-label="Facebook da Bruma Cafeteria"><svg class="icone" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Navegação rápida">
+        <p class="rodape-titulo">Navegação rápida</p>
+        <ul class="rodape-links">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Quem Somos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="rodape-titulo">Contato</p>
+        <ul class="rodape-links">
+          <li><a href="tel:+554130428810">(41) 3042-8810</a></li>
+          <li><a href="https://wa.me/5541998743210" target="_blank" rel="noopener">WhatsApp +55 (41) 99874-3210</a></li>
+          <li class="rodape-endereco">Alameda Prudente de Moraes, 1142 - Batel, Curitiba - PR, 80430-220</li>
+        </ul>
+      </div>
+      <div>
+        <p class="rodape-titulo">Horário</p>
+        <ul class="rodape-horario">
+          <li>Ter–Sex: 08h às 19h</li>
+          <li>Sáb–Dom: 08h30 às 18h</li>
+          <li>Seg: Fechado</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <p>© 2026 Bruma Cafeteria. Todos os direitos reservados.</p>
+      <ul class="rodape-legal">
+        <li><a href="/privacidade.html">Política de Privacidade</a></li>
+        <li><button class="btn-texto" type="button" data-gerenciar-cookies hidden>Gerenciar cookies</button></li>
+      </ul>
+      <p>Desenvolvido por OFS Digital</p>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-flutuante" href="https://wa.me/5541998743210" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg class="icone" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+</a>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Qual é a faixa de preço dos cafés e produtos na Bruma Cafeteria?", "acceptedAnswer": {"@type": "Answer", "text": "Nossos itens variam de R$ 12 a R$ 85, considerando bebidas e pães para consumo no local, pacotes de grãos torrados e kits. Para valores exatos do dia ou encomendas, basta chamar no WhatsApp."}},
+    {"@type": "Question", "name": "Onde fica a cafeteria no Batel Curitiba e como chegar?", "acceptedAnswer": {"@type": "Answer", "text": "Estamos na Alameda Prudente de Moraes, 1142, no Batel, em Curitiba. Você pode usar o mapa da página ou abrir o link do Google Maps para traçar sua rota de carro, bicicleta ou transporte público."}},
+    {"@type": "Question", "name": "Qual é o horário de funcionamento da Bruma Cafeteria?", "acceptedAnswer": {"@type": "Answer", "text": "Funcionamos de terça a sexta-feira, das 08h às 19h, e aos sábados e domingos, das 08h30 às 18h. Fechamos às segundas-feiras para organização e bastidores da casa."}},
+    {"@type": "Question", "name": "A Bruma Cafeteria é uma boa cafeteria para trabalhar em Curitiba?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, contamos com ambiente tranquilo, Wi-Fi de alta velocidade e tomadas nas mesas para quem precisa trabalhar ou estudar. Se quiser confirmar movimento em algum horário específico, fale com a equipe no WhatsApp."}},
+    {"@type": "Question", "name": "Vocês oferecem cafeteria com opções veganas e sem glúten em Curitiba?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, produzimos diariamente opções veganas, sem lactose e sem glúten na nossa linha de padaria e confeitaria. Como a fornada varia ao longo do dia, você pode consultar o cardápio do momento pelo WhatsApp."}},
+    {"@type": "Question", "name": "Como funciona a torrefação artesanal de café e a compra de grãos?", "acceptedAnswer": {"@type": "Answer", "text": "Fazemos torra própria toda terça-feira em pequenos lotes com grãos do Sul de Minas e do Cerrado Mineiro. Vendemos pacotes de 250g e 500g em grãos ou moídos na hora para espresso, coador, V60, Aeropress ou prensa."}},
+    {"@type": "Question", "name": "Preciso entender de café especial para pedir na casa?", "acceptedAnswer": {"@type": "Answer", "text": "Não precisa ter experiência prévia nem saber termos técnicos. Nossos baristas orientam você de forma simples para escolher uma bebida equilibrada, seja mais suave, doce ou intensa."}},
+    {"@type": "Question", "name": "Como fazer um pedido ou reservar um kit pelo WhatsApp?", "acceptedAnswer": {"@type": "Answer", "text": "Basta clicar em \"Falar no WhatsApp\" e enviar sua mensagem com o que procura ou a data desejada. Nossa equipe responde diretamente pelo chat para alinhar disponibilidade e retirada."}},
+    {"@type": "Question", "name": "Quais formas de pagamento são aceitas na loja?", "acceptedAnswer": {"@type": "Answer", "text": "Consulte diretamente a equipe no balcão ou pelo WhatsApp para confirmar as opções de pagamento vigentes no dia da visita ou encomenda. Assim você já organiza tudo com tranquilidade."}}
+  ]
+}
+</script>
+<script src="/assets/js/script.js" defer></script>
+</body>
+</html>
