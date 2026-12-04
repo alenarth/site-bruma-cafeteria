@@ -1,9 +1,10 @@
 # Bruma Cafeteria
 
-Site one-page da Bruma Cafeteria, cafeteria de cafés especiais no Batel, em Curitiba/PR.
+> **Projeto exemplo.** A Bruma Cafeteria não existe: nome, endereço, CNPJ, telefones, avaliações e depoimentos são fictícios, criados para demonstrar o processo de criação de sites da OFSTA Digital. As fotos são de bancos de imagem gratuitos.
 
-- **Produção:** https://brumacafeteria.com.br
-- **Homologação:** https://brumacafeteria.offstagealen.com (não indexada pelo Google)
+Site one-page de uma cafeteria de cafés especiais em Curitiba/PR.
+
+**Demonstração:** https://brumacafeteria.offstagealen.com (não indexada pelo Google)
 
 ## Estrutura
 
@@ -12,11 +13,11 @@ index.html          página principal
 privacidade.html    política de privacidade e cookies
 404.html            página de erro
 assets/css|js|img|fonts
-.htaccess           HTTPS, sem www, 404, gzip, cache e noindex fora da produção
+.htaccess           HTTPS, sem www, 404, gzip, cache e noindex fora do domínio final
 sitemap.xml · robots.txt · llms.txt
 ```
 
-HTML, CSS e JS puros, sem build e sem dependências externas. Este repositório contém só o site publicado; briefing, copy e fotos originais ficam fora dele.
+HTML, CSS e JS puros, sem build e sem dependências externas. O domínio `brumacafeteria.com.br`, usado em canonical, sitemap e dados estruturados, é o domínio previsto no briefing fictício.
 
 ## Rodar localmente
 
